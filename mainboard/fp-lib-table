@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Drivers") (type "KiCad") (uri "${KIPRJMOD}/Drivers.pretty") (options "") (descr ""))
+)
