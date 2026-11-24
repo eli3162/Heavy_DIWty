@@ -5,8 +5,8 @@
 	(uuid "ee55f2b8-0bbc-465d-ac8f-e4666ce56525")
 	(paper "A4")
 	(title_block
-		(title "Print Mainboard")
-		(date "2026-11-17")
+		(title "RP2350 Printer Board")
+		(date "2026-11-22")
 		(rev "4.0")
 		(company "Ethan Inc.")
 	)
