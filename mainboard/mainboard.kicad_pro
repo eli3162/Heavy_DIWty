@@ -677,7 +677,7 @@
         "uuid": "ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
       }
     ],
-    "used_designators": "Core2350B1,J1-32,U1-12,C2-16,SW1-6,A1-2,Q1-6,D1-4,#PWR1-34,JP1-10,R1-3,TP1-16",
+    "used_designators": "Core2350B1,J1-32,C2-16,U1-12,SW1-6,TP1-16,R1-3,JP1-10,A1-2,Q1-6,D1-4,#PWR1-34",
     "variants": []
   },
   "sheets": [
