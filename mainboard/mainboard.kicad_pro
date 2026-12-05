@@ -256,7 +256,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "4.0"
+      "sch_revision": "1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -677,7 +677,7 @@
         "uuid": "ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
       }
     ],
-    "used_designators": "Core2350B1,J1-32,C2-16,U1-12,SW1-6,TP1-16,R1-3,JP1-10,A1-2,Q1-6,D1-4,#PWR1-34",
+    "used_designators": "TP1-16,H1-4,R1-16,JP1-13,U1-12,C1-16,SW1-6,#PWR1-315,D1-4,Q1-6,A1-2,#SYM1-5,J1-32,Core2350B1",
     "variants": []
   },
   "sheets": [
