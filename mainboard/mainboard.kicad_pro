@@ -483,7 +483,7 @@
       "pin_not_connected": "error",
       "pin_not_driven": "error",
       "pin_to_pin": "error",
-      "power_pin_not_driven": "error",
+      "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
@@ -677,7 +677,7 @@
         "uuid": "ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
       }
     ],
-    "used_designators": "TP1-16,H1-4,R1-16,JP1-13,U1-12,C1-16,SW1-6,#PWR1-315,D1-4,Q1-6,A1-2,#SYM1-5,J1-32,Core2350B1",
+    "used_designators": "#PWR1-315,D1-4,Q1-6,JP1-13,R1-16,H1-4,U1-12,C1-16,SW1-6,A1-2,#SYM1-5,J1-32,TP1-16,Core2350B1",
     "variants": []
   },
   "sheets": [

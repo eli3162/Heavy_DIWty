@@ -6,9 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Heavy DIWty Control Board")
-		(date "2026-12-04")
+		(date "2026-12-05")
 		(rev "1.0")
-		(company "Ethan Inc.")
+		(company "Ethan Li")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
@@ -7909,7 +7909,7 @@
 		(at 21.59 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "77350c2e-ccde-4519-8f02-341220b74778")
+		(uuid "405e6db3-2945-4634-9731-9281774e719f")
 	)
 	(junction
 		(at 40.64 50.8)
@@ -10120,7 +10120,7 @@
 		(at 274.32 31.75 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
@@ -10172,17 +10172,6 @@
 			)
 		)
 		(property "Description" "ESD warning/\"Do not touch\" symbol, small"
-			(at 274.32 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 274.32 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -11071,7 +11060,7 @@
 		(at 280.67 31.75 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
@@ -11123,17 +11112,6 @@
 			)
 		)
 		(property "Description" "Flash symbol, small"
-			(at 280.67 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 280.67 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -11346,7 +11324,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-08P_1x08_P5.00mm"
 			(at 44.45 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -14345,7 +14323,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TMC2208_SILENTSTEPSTICK:MODULE_TMC2208_SILENTSTEPSTICK"
+		(property "Footprint" "Motors:TMC2208_SILENTSTEPSTICK"
 			(at 143.51 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -16337,7 +16315,7 @@
 		(at 276.86 21.59 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
@@ -16389,17 +16367,6 @@
 			)
 		)
 		(property "Description" "Open Hardware logo, small"
-			(at 276.86 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 276.86 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -18258,7 +18225,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45985b77-09b0-4a8d-97ea-94a28c3f1c26")
-		(property "Reference" "Core2350B"
+		(property "Reference" "Core2350B1"
 			(at 247.65 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18491,7 +18458,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "Core2350B")
+					(reference "Core2350B1")
 					(unit 1)
 				)
 			)
@@ -22283,7 +22250,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TMC2208_SILENTSTEPSTICK:MODULE_TMC2208_SILENTSTEPSTICK"
+		(property "Footprint" "Motors:TMC2208_SILENTSTEPSTICK"
 			(at 85.09 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -26144,7 +26111,7 @@
 		(at 274.32 36.83 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
@@ -26196,17 +26163,6 @@
 			)
 		)
 		(property "Description" "Magnetic field warning symbol, small"
-			(at 274.32 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 274.32 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -27616,7 +27572,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TMC2208_SILENTSTEPSTICK:MODULE_TMC2208_SILENTSTEPSTICK"
+		(property "Footprint" "Motors:TMC2208_SILENTSTEPSTICK"
 			(at 143.51 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -37515,7 +37471,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TMC2208_SILENTSTEPSTICK:MODULE_TMC2208_SILENTSTEPSTICK"
+		(property "Footprint" "Motors:TMC2208_SILENTSTEPSTICK"
 			(at 85.09 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -37897,7 +37853,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TMC2208_SILENTSTEPSTICK:MODULE_TMC2208_SILENTSTEPSTICK"
+		(property "Footprint" "Motors:TMC2208_SILENTSTEPSTICK"
 			(at 143.51 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -40293,7 +40249,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-04P_1x04_P5.00mm"
 			(at 44.45 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -40588,7 +40544,7 @@
 		(at 280.67 36.83 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
@@ -40640,17 +40596,6 @@
 			)
 		)
 		(property "Description" "Radio waves warning symbol, small"
-			(at 280.67 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 280.67 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -41017,7 +40962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TMC2208_SILENTSTEPSTICK:MODULE_TMC2208_SILENTSTEPSTICK"
+		(property "Footprint" "Motors:TMC2208_SILENTSTEPSTICK"
 			(at 143.51 38.1 0)
 			(hide yes)
 			(show_name no)
