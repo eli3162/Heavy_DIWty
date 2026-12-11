@@ -18079,7 +18079,7 @@
 				)
 			)
 		)
-		(property "Value" "THERMAL 3"
+		(property "Value" "THERMAL 4"
 			(at 74.93 184.1499 90)
 			(show_name no)
 			(do_not_autoplace no)
