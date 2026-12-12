@@ -5,17 +5,17 @@
       "Application": "Pcbnew",
       "Version": "10.0.5"
     },
-    "CreationDate": "2026-11-22T15:32:26-05:00"
+    "CreationDate": "2026-12-11T22:27:35-05:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "mainboard",
       "GUID": "6d61696e-626f-4617-9264-2e6b69636164",
-      "Revision": "rev?"
+      "Revision": "1.0"
     },
     "Size": {
-      "X": 84.05,
-      "Y": 79.55
+      "X": 90.05,
+      "Y": 100.05
     },
     "LayerNumber": 4,
     "BoardThickness": 1.6,
@@ -36,7 +36,9 @@
       "PadToPad": 0.2,
       "PadToTrack": 0.2,
       "TrackToTrack": 0.2,
-      "MinLineWidth": 0.2
+      "MinLineWidth": 0.2,
+      "TrackToRegion": 0.5,
+      "RegionToRegion": 0.5
     }
   ],
   "FilesAttributes": [
