@@ -3,7 +3,7 @@ title: "Heavy DIWty"
 github: "https://github.com/eli3162/Heavy_DIWty"
 description: "Heavy DIWty is a custom Direct Ink Writing (DIW) 3D printer (do you get the pun?), useful for printing gels, solvents, and CANDYYYYYY! Both the printer frame and controller are custom-built."
 created_at: "2026-12-04"
-total_time: "10h 30m"
+total_time: "13h"
 ---
 
 # December 4, 2026: Started designing the PCB schematic
@@ -78,3 +78,23 @@ That wraps up today's session!
 Timelapse: https://lapse.hackclub.com/timelapse/RdqWtkGs5LU_
 
 **Total time spent: 3h**
+
+# December 12, 2026: Added labels and fixed soldermasks and labeled BOM
+<!-- fabricate:entry 6116 -->
+
+This session I:
+- Added labels for all the plugs
+- Added component values for the BOM
+- Fixed soldermask and hole / pad shapes
+
+Next Session I will:
+- Finalize the PCB and BOM, and submit design
+- Start working on 3D Model of printer frame (CoreXY hopefully)
+
+Goodnight!
+-Ethan Li
+
+Timelapse: https://lapse.hackclub.com/timelapse/dp5TtP_kCM3W
+Timelapse: https://lapse.hackclub.com/timelapse/Pg5zqoKKWkBb
+
+**Total time spent: 2h 30m**
