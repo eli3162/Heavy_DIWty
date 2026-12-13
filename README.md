@@ -1,2 +1,2 @@
 # Heavy DIWty
-Heavy DIWty is a custom, Direct Ink Writing (DIW) Printer (Pun Intended) made to extrude gels, pastes, and CANDYYYYY! Both the printer and the control board are custom made. The firmware is Klipper, a open source and robust printer control software. 
+Heavy DIWty is a low-cost, portable, custom Direct Ink Writing (DIW) or Fused Deposition Modeling (FDM) 3D printer, useful for printing gels, solvents, plastics, and edibles! Both the printer frame and controller are custom-built.
