@@ -3,7 +3,7 @@ title: "Heavy DIWty"
 github: "https://github.com/eli3162/Heavy_DIWty"
 description: "Heavy DIWty is a custom Direct Ink Writing (DIW) 3D printer (do you get the pun?), useful for printing gels, solvents, and CANDYYYYYY! Both the printer frame and controller are custom-built."
 created_at: "2026-12-04"
-total_time: "13h"
+total_time: "20h"
 ---
 
 # December 4, 2026: Started designing the PCB schematic
@@ -98,3 +98,28 @@ Timelapse: https://lapse.hackclub.com/timelapse/dp5TtP_kCM3W
 Timelapse: https://lapse.hackclub.com/timelapse/Pg5zqoKKWkBb
 
 **Total time spent: 2h 30m**
+
+# December 13, 2026: Started Designing Printer Frame in CAD
+<!-- fabricate:entry 6228 -->
+
+This session I:
+- 3d Modeled MGN7 Linear Rails and Carriages
+- Designed a CoreXY Belt System
+- Finished the X and Y axis
+- Added 3d Printer Mounting thingies?
+- Modeled an extruder hotend and mount (No direct drive, only bowden setup)
+
+Next Session I will:
+- Add Z axis support (Hopefully Foldable :>)
+
+Screenshots cause why not:
+![](https://fabricate.hackclub-assets.com/25e919600bad0b286edd72edc9e7d2c868b01a8be392414998a5df9cae4ba50c/image-png/image_2026-12-13_215357794.png)
+![](https://fabricate.hackclub-assets.com/366076252cf64c197e4b05d28f3b3e68b0630137201544a3c6377b6b96a82097/image-png/image_2026-12-13_215421549.png)
+
+Have a wonderful day! 
+-Ethan Li
+
+Timelapse: https://lapse.hackclub.com/timelapse/Y1uOgJyYmB2U
+Timelapse: https://lapse.hackclub.com/timelapse/ebFd9tgHegq6
+
+**Total time spent: 7h**
