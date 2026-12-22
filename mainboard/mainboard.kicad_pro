@@ -719,7 +719,7 @@
         "uuid": "ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
       }
     ],
-    "used_designators": "#PWR1-315,D1-4,Q1-6,JP1-13,R1-16,H1-4,U1-12,C1-16,SW1-6,A1-2,#SYM1-5,J1-32,TP1-16,Core2350B1",
+    "used_designators": "SW1-6,BEDSW1,MCU_USB1,HEATING1,GPIO1,DEBUG1,MCU1,A1-2,#PWR1-315,Core2350B1,D1-4,BOOT1,Q1-6,PWR1,J1-32,JP1-13,I2C1,R1-16,H1-4,U1-12,USBALT1,SERIAL1,C1-16,#SYM1-5,TP1-16",
     "variants": []
   },
   "sheets": [

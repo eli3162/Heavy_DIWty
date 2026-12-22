@@ -10281,7 +10281,7 @@
 				)
 			)
 		)
-		(property "Value" "ADC Reference"
+		(property "Value" "+3.3V"
 			(at 266.7 96.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11066,8 +11066,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Cap"
+		(property "Value" "Cap 100µf"
 			(at 146.05 39.4969 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11214,7 +11215,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b2a3788-5273-406d-9d53-8d6958959304")
-		(property "Reference" "J18"
+		(property "Reference" "HEATING1"
 			(at 47.244 159.004 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11225,8 +11226,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "HEAT"
+		(property "Value" "Screw Terminal 01x08"
 			(at 47.244 163.83 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11296,7 +11298,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J18")
+					(reference "HEATING1")
 					(unit 1)
 				)
 			)
@@ -11481,7 +11483,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c7836f5-9339-41a1-a548-b907a4a410af")
-		(property "Reference" "J4"
+		(property "Reference" "M4"
 			(at 256.032 68.072 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11491,8 +11493,9 @@
 				)
 			)
 		)
-		(property "Value" "M4"
+		(property "Value" "P2.54mm connector 01x04"
 			(at 256.032 66.04 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11549,7 +11552,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J4")
+					(reference "M4")
 					(unit 1)
 				)
 			)
@@ -13144,8 +13147,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d19ce9c-bf0b-4020-a33e-fb6a1592984a")
-		(property "Reference" "J11"
-			(at 198.882 148.59 0)
+		(property "Reference" "I2C1"
+			(at 199.898 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13154,8 +13157,9 @@
 				)
 			)
 		)
-		(property "Value" "AUX I2C"
+		(property "Value" "P2.54mm connector 01x04"
 			(at 201.168 150.876 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13212,7 +13216,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J11")
+					(reference "I2C1")
 					(unit 1)
 				)
 			)
@@ -13476,8 +13480,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Cap"
+		(property "Value" "Cap 100µf"
 			(at 146.05 115.6969 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13702,7 +13707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21a6c83b-fbaa-46b6-8cfb-27767f4b2f72")
-		(property "Reference" "J21"
+		(property "Reference" "GPIO1"
 			(at 47.2439 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13713,8 +13718,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "GPIO"
+		(property "Value" "P2.54mm connector 01x12"
 			(at 47.244 107.95 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13796,7 +13802,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J21")
+					(reference "GPIO1")
 					(unit 1)
 				)
 			)
@@ -14945,8 +14951,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bfd8340-9fc9-4967-b1cf-4fd0aa9286d4")
-		(property "Reference" "J7"
-			(at 199.136 120.65 0)
+		(property "Reference" "END1"
+			(at 200.152 122.174 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14955,8 +14961,9 @@
 				)
 			)
 		)
-		(property "Value" "ENDSTOP 1"
+		(property "Value" "P2.54mm connector 01x02"
 			(at 203.2 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15007,7 +15014,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J7")
+					(reference "END1")
 					(unit 1)
 				)
 			)
@@ -15494,8 +15501,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30017032-03fe-4ad6-b001-469ddf97f32d")
-		(property "Reference" "J23"
-			(at 30.734 72.39 0)
+		(property "Reference" "USBALT1"
+			(at 29.21 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15504,8 +15511,9 @@
 				)
 			)
 		)
-		(property "Value" "USB ALT"
+		(property "Value" "P2.54mm connector 01x04"
 			(at 28.702 74.93 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15562,7 +15570,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J23")
+					(reference "USBALT1")
 					(unit 1)
 				)
 			)
@@ -15590,7 +15598,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED P5.0mm"
 			(at 222.758 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -15750,7 +15758,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "345a9cf7-e769-4bc1-a655-2e34c44ae92d")
-		(property "Reference" "J5"
+		(property "Reference" "M5"
 			(at 280.162 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15760,8 +15768,9 @@
 				)
 			)
 		)
-		(property "Value" "M5"
+		(property "Value" "P2.54mm connector 01x04"
 			(at 280.162 49.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15818,7 +15827,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J5")
+					(reference "M5")
 					(unit 1)
 				)
 			)
@@ -15925,7 +15934,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 100kΩ"
 			(at 78.74 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -16005,7 +16014,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 1kΩ"
 			(at 76.2 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -16546,7 +16555,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "391cd901-6138-4751-82fb-76422bcb45a6")
-		(property "Reference" "J15"
+		(property "Reference" "TH4"
 			(at 89.916 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16556,8 +16565,9 @@
 				)
 			)
 		)
-		(property "Value" "THERMOSISTOR 4"
+		(property "Value" "P2.54mm connector 01x02"
 			(at 96.266 186.69 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16608,7 +16618,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J15")
+					(reference "TH4")
 					(unit 1)
 				)
 			)
@@ -16637,8 +16647,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Cap"
+		(property "Value" "Cap 100µf"
 			(at 146.05 77.5969 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17035,8 +17046,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Cap"
+		(property "Value" "Cap 100µf"
 			(at 250.19 151.2569 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17430,7 +17442,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 330Ω"
 			(at 233.68 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -17589,7 +17601,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 1kΩ"
 			(at 148.59 190.5 90)
 			(hide yes)
 			(show_name no)
@@ -17818,8 +17830,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "412c1032-05e4-468a-b80e-96f3531fbf2f")
-		(property "Reference" "J20"
-			(at 47.244 85.09 0)
+		(property "Reference" "DEBUG1"
+			(at 44.45 80.518 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17828,8 +17840,9 @@
 				)
 			)
 		)
-		(property "Value" "DEBUG"
+		(property "Value" "P2.54mm connector 01x03"
 			(at 29.21 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17883,7 +17896,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J20")
+					(reference "DEBUG1")
 					(unit 1)
 				)
 			)
@@ -18137,7 +18150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45985b77-09b0-4a8d-97ea-94a28c3f1c26")
-		(property "Reference" "Core2350B1"
+		(property "Reference" "MCU1"
 			(at 247.65 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18147,8 +18160,9 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "Core2350B"
 			(at 247.65 119.38 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18370,7 +18384,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "Core2350B1")
+					(reference "MCU1")
 					(unit 1)
 				)
 			)
@@ -19265,7 +19279,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "+3.3V"
 			(at 71.12 181.6099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19818,7 +19832,7 @@
 			)
 		)
 		(property "Value" "Firmware Boot"
-			(at 29.21 24.638 90)
+			(at 31.75 24.638 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20512,7 +20526,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58321be6-9728-488a-969d-f5f6b0c0c2ea")
-		(property "Reference" "J6"
+		(property "Reference" "M6"
 			(at 280.162 68.072 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20522,8 +20536,9 @@
 				)
 			)
 		)
-		(property "Value" "M6"
+		(property "Value" "P2.54mm connector 01x04"
 			(at 280.162 66.04 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20580,7 +20595,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J6")
+					(reference "M6")
 					(unit 1)
 				)
 			)
@@ -20598,8 +20613,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "595e2351-9e8c-4e8b-9004-dab716b7d6b0")
-		(property "Reference" "J8"
-			(at 199.136 127 0)
+		(property "Reference" "END2"
+			(at 200.152 128.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20608,8 +20623,9 @@
 				)
 			)
 		)
-		(property "Value" "ENDSTOP 2"
+		(property "Value" "P2.54mm connector 01x02"
 			(at 203.2 129.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20660,7 +20676,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J8")
+					(reference "END2")
 					(unit 1)
 				)
 			)
@@ -20756,8 +20772,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a52c800-1139-415a-bdbf-6633a4a08d56")
-		(property "Reference" "J10"
-			(at 199.136 139.7 0)
+		(property "Reference" "BEDSW1"
+			(at 201.422 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20766,8 +20782,9 @@
 				)
 			)
 		)
-		(property "Value" "BEDPROBE1"
+		(property "Value" "P2.54mm connector 01x02"
 			(at 203.2 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20818,7 +20835,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J10")
+					(reference "BEDSW1")
 					(unit 1)
 				)
 			)
@@ -21082,7 +21099,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 330Ω"
 			(at 233.68 27.94 90)
 			(hide yes)
 			(show_name no)
@@ -21652,7 +21669,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60fb0924-cd15-49c3-9dba-2219960e726a")
-		(property "Reference" "J1"
+		(property "Reference" "M1"
 			(at 231.902 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21662,8 +21679,9 @@
 				)
 			)
 		)
-		(property "Value" "M1"
+		(property "Value" "P2.54mm connector 01x04"
 			(at 231.902 49.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21720,7 +21738,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J1")
+					(reference "M1")
 					(unit 1)
 				)
 			)
@@ -22882,7 +22900,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 100kΩ"
 			(at 78.74 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -23751,7 +23769,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "+3.3V"
 			(at 71.12 165.0999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24220,7 +24238,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 1kΩ"
 			(at 76.2 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -24605,7 +24623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7993556d-fbdf-4301-b4f2-356ca94052f6")
-		(property "Reference" "J12"
+		(property "Reference" "TH1"
 			(at 89.916 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24615,8 +24633,9 @@
 				)
 			)
 		)
-		(property "Value" "THERMOSISTOR 1"
+		(property "Value" "P2.54mm connector 01x02"
 			(at 96.266 161.29 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24667,7 +24686,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J12")
+					(reference "TH1")
 					(unit 1)
 				)
 			)
@@ -25394,7 +25413,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80a5ca2c-479f-4601-b8fc-9431aaf41dad")
-		(property "Reference" "SW1"
+		(property "Reference" "BOOT1"
 			(at 26.67 24.638 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25404,8 +25423,9 @@
 				)
 			)
 		)
-		(property "Value" "BOOTSEL"
+		(property "Value" "6mm Tactile Pushbutton"
 			(at 26.67 17.78 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25456,7 +25476,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "SW1")
+					(reference "BOOT1")
 					(unit 1)
 				)
 			)
@@ -25484,7 +25504,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 1kΩ"
 			(at 139.7 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -25643,7 +25663,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 100kΩ"
 			(at 78.74 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -25804,7 +25824,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "+3.3V"
 			(at 71.12 172.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27654,8 +27674,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Cap"
+		(property "Value" "Cap 100µf"
 			(at 87.63 38.2269 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27971,7 +27992,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 100kΩ"
 			(at 78.74 168.91 90)
 			(hide yes)
 			(show_name no)
@@ -29258,8 +29279,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Cap"
+		(property "Value" "Cap 100µf"
 			(at 146.05 153.7969 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29890,7 +29912,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED P5.0mm"
 			(at 222.758 17.78 0)
 			(hide yes)
 			(show_name no)
@@ -30207,7 +30229,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9361f91-bd5e-4a85-a8b7-7262a1489a4b")
-		(property "Reference" "J14"
+		(property "Reference" "TH3"
 			(at 89.916 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30217,8 +30239,9 @@
 				)
 			)
 		)
-		(property "Value" "THERMOSISTOR 3"
+		(property "Value" "P2.54mm connector 01x02"
 			(at 96.266 177.8 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30269,7 +30292,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J14")
+					(reference "TH3")
 					(unit 1)
 				)
 			)
@@ -30995,7 +31018,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad24ccf0-7d7f-48f3-9aac-247c39bd0b40")
-		(property "Reference" "J13"
+		(property "Reference" "TH2"
 			(at 89.916 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31005,8 +31028,9 @@
 				)
 			)
 		)
-		(property "Value" "THERMOSISTOR 2"
+		(property "Value" "P2.54mm connector 01x02"
 			(at 96.266 170.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31057,7 +31081,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J13")
+					(reference "TH2")
 					(unit 1)
 				)
 			)
@@ -31557,7 +31581,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED P5.0mm"
 			(at 222.758 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -33386,7 +33410,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "+3.3V"
 			(at 71.12 156.2099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34006,8 +34030,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2684c7b-1d55-46dc-ac2c-61036b21751a")
-		(property "Reference" "J24"
-			(at 33.528 19.05 0)
+		(property "Reference" "SERIAL1"
+			(at 31.496 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34016,8 +34040,9 @@
 				)
 			)
 		)
-		(property "Value" "SERIAL"
+		(property "Value" "P2.54mm connector 01x03"
 			(at 32.258 15.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34071,7 +34096,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J24")
+					(reference "SERIAL1")
 					(unit 1)
 				)
 			)
@@ -34176,7 +34201,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 330Ω"
 			(at 233.68 19.05 90)
 			(hide yes)
 			(show_name no)
@@ -34967,8 +34992,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Cap"
+		(property "Value" "Cap 100µf"
 			(at 87.63 80.1369 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35675,7 +35701,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 1kΩ"
 			(at 83.82 138.43 90)
 			(hide yes)
 			(show_name no)
@@ -36296,7 +36322,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d72b9354-0417-4f82-899c-e5f480a98156")
-		(property "Reference" "J3"
+		(property "Reference" "M3"
 			(at 256.032 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36306,8 +36332,9 @@
 				)
 			)
 		)
-		(property "Value" "M3"
+		(property "Value" "P2.54mm connector 01x04"
 			(at 256.032 49.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36364,7 +36391,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J3")
+					(reference "M3")
 					(unit 1)
 				)
 			)
@@ -36471,7 +36498,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 1kΩ"
 			(at 83.82 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -37620,7 +37647,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e10d0709-9e8c-49f5-9b89-4fac74ca7cc4")
-		(property "Reference" "J22"
+		(property "Reference" "MCU_USB1"
 			(at 47.752 29.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37630,8 +37657,9 @@
 				)
 			)
 		)
-		(property "Value" "MCU USB"
+		(property "Value" "USB 2.0-only 16P Type-C Receptacle connector"
 			(at 25.4 27.686 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37727,7 +37755,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J22")
+					(reference "MCU_USB1")
 					(unit 1)
 				)
 			)
@@ -38319,7 +38347,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e54c1298-3b16-4c1d-998c-0abbe1989f1f")
-		(property "Reference" "J2"
+		(property "Reference" "M2"
 			(at 231.902 68.072 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38329,8 +38357,9 @@
 				)
 			)
 		)
-		(property "Value" "M2"
+		(property "Value" "P2.54mm connector 01x04"
 			(at 231.902 66.04 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38387,7 +38416,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J2")
+					(reference "M2")
 					(unit 1)
 				)
 			)
@@ -38414,7 +38443,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 5.1kΩ"
 			(at 44.45 35.56 90)
 			(hide yes)
 			(show_name no)
@@ -39981,8 +40010,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f338014d-52f3-4e12-a741-74c7c30bc575")
-		(property "Reference" "J9"
-			(at 199.136 133.35 0)
+		(property "Reference" "END3"
+			(at 200.152 134.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39991,8 +40020,9 @@
 				)
 			)
 		)
-		(property "Value" "ENDSTOP 3"
+		(property "Value" "P2.54mm connector 01x02"
 			(at 203.2 135.89 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40043,7 +40073,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J9")
+					(reference "END3")
 					(unit 1)
 				)
 			)
@@ -40139,7 +40169,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3681f21-10e4-4347-96ea-2ffc225ad84f")
-		(property "Reference" "J19"
+		(property "Reference" "PWR1"
 			(at 47.3709 133.223 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40150,8 +40180,9 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PWR"
+		(property "Value" "Screw Terminal 01x04"
 			(at 47.244 136.906 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40209,7 +40240,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J19")
+					(reference "PWR1")
 					(unit 1)
 				)
 			)
@@ -40539,7 +40570,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4befea9-abe9-4cd8-8ecd-fcd08368927c")
-		(property "Reference" "J16"
+		(property "Reference" "FAN1"
 			(at 44.196 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40549,8 +40580,9 @@
 				)
 			)
 		)
-		(property "Value" "FAN 1"
+		(property "Value" "P2.54mm connector 01x02"
 			(at 45.212 180.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40601,7 +40633,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J16")
+					(reference "FAN1")
 					(unit 1)
 				)
 			)
@@ -41278,7 +41310,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 1kΩ"
 			(at 233.68 13.97 90)
 			(hide yes)
 			(show_name no)
@@ -41359,7 +41391,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED P5.0mm"
 			(at 222.758 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -41441,7 +41473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f830bc13-d2aa-47d5-92d4-f1a307d3d322")
-		(property "Reference" "J17"
+		(property "Reference" "FAN2"
 			(at 44.196 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41451,8 +41483,9 @@
 				)
 			)
 		)
-		(property "Value" "FAN 2"
+		(property "Value" "P2.54mm connector 01x02"
 			(at 45.212 186.69 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41503,7 +41536,7 @@
 		(instances
 			(project "mainboard"
 				(path "/ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
-					(reference "J17")
+					(reference "FAN2")
 					(unit 1)
 				)
 			)
@@ -42134,7 +42167,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "R 5.1kΩ"
 			(at 44.45 33.02 90)
 			(hide yes)
 			(show_name no)
