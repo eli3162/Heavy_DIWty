@@ -18,3 +18,8 @@ PCB Routing:
 ## 3d Printer Frame
 Read-only [Onshape Link](https://cad.onshape.com/documents/6eec950732d5f79810357b91/w/0833d7c518170b58b1ea12e4/e/8c7a817c2a520e3db802e26d):
 
+Frame Folded:
+![Frame Folded](frame/Printer%20Assembly%20Closed.png)
+
+Frame Open:
+![Frame Open](frame/Printer%20Assembly%20Open.png)
