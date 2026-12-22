@@ -7,7 +7,7 @@ Heavy DIWty is a low-cost, portable, custom Direct Ink Writing (DIW) or Fused De
 The schematic for the control board was made with Kicad, as well as the routing.
 
 Schematic:
-![Mainboard Schematic](mainboard_schematic.png)
+![Mainboard Schematic](mainboard/mainboard_schematic.png)
 
 PCB Routing:
 ![Mainboard PCB Routing](mainboard/mainboard_pcb.png)
