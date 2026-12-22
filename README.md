@@ -45,7 +45,5 @@ Frame Open:
 | $5.75      | $5.75       | https://www.amazon.com/Hapric-Screw-Assortment-8-35MM-Bolts/dp/B0DFWM68PX/ref=sr_1_4?th=1                         | 1        | M5 Screw Kit                                 |
 | $9.99      | $9.99       | https://www.amazon.com/800Pcs-Assortment-Washers-Stainless-Printing/dp/B0DPHFXCKN/ref=sr_1_6_sspa                 | 1        | M3 Screw Kit                                 |
 | $11.99     | $11.99      | https://www.amazon.com/3Dman-Toothless-Aluminum-Timing-Printer/dp/B07RV2T54M/ref=sr_1_15?th=1                     | 1        | Idler Pullies                                |
-| $16.99     | $16.99      | https://www.amazon.com/Zeelo-Timing-Tensioner-Torsion-Printer/dp/B08SMFM3Z6/ref=sr_1_4?th=1                       | 1        | Belt Set                                     |
-|            |             |                                                                                                                   |          |                                              |
-|            |             |                                                                                                                   |          |                                              |
+| $16.99     | $16.99      | https://www.amazon.com/Zeelo-Timing-Tensioner-Torsion-Printer/dp/B08SMFM3Z6/ref=sr_1_4?th=1                       | 1        | Belt Set                                     |                                
 | Total:     | $235.52     |                                                                                                                   |          |                                              |
