@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.19,
-          "height": 2.19,
-          "width": 1.74
+          "drill": 0.8,
+          "height": 1.6,
+          "width": 1.6
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -719,7 +719,7 @@
         "uuid": "ee55f2b8-0bbc-465d-ac8f-e4666ce56525"
       }
     ],
-    "used_designators": "SW1-6,BEDSW1,MCU_USB1,HEATING1,GPIO1,DEBUG1,MCU1,A1-2,#PWR1-315,Core2350B1,D1-4,BOOT1,Q1-6,PWR1,J1-32,JP1-13,I2C1,R1-16,H1-4,U1-12,USBALT1,SERIAL1,C1-16,#SYM1-5,TP1-16",
+    "used_designators": "GPIO1,DEBUG1,SW1-6,MCU_USB1,BEDSW1,MCU1,A1-2,#PWR1-315,D1-4,Core2350B1,BOOT1,Q1-6,J1-32,JP1-13,PWR1,H1-4,I2C1,R1-16,SERIAL1,C1-16,USBALT1,U1-12,HEATING1,#SYM1-5,TP1-16",
     "variants": []
   },
   "sheets": [
