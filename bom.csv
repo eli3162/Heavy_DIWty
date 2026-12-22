@@ -1,20 +1,20 @@
-Unit Price,Final Price,Link,Quantity,Name
-$7.99,$7.99,https://www.amazon.com/2-54mm-Breakaway-Female-Connector-Arduino/dp/B01MQ48T2V/ref=sr_1_2_sspa?th=1,1,40pin 2.54mm Headers
-$5.89,$5.89,https://www.amazon.com/QIYANGBRI-Momentary-Tactile-Button-Switch/dp/B0H1H8PGMD/ref=sr_1_2_sspa,1,6mm Tactile Pushbutton
-$7.99,$7.99,https://www.amazon.com/2-54mm-Breakaway-Female-Connector-Arduino/dp/B01MQ48T2V/ref=sr_1_2_sspa?th=1,1,Cap 100µf Kit
-$4.59,$4.59,https://www.amazon.com/California-JOS-50-PCS-Colorful/dp/B0CR886L92/ref=sr_1_3?th=1,1,LED P5.0mm Kit
-$8.98,$8.98,https://www.amazon.com/Tnisesm-0-2inch-Terminal-Connector-Spliced/dp/B088LSS14J/ref=sr_1_1_sspa?th=1,1,Screw Terminal Kit
-$11.51,$11.51,https://www.amazon.com/Waveshare-Core2350B-Raspberry-Dual-Architecture-Microcontroller/dp/B0FHHCF9J1/ref=sr_1_13,1,Core2350B
-$9.90,$9.90,https://www.amazon.com/dp/B0HK7RFDSF?plpRedirect=mhFallback&ref=clp_hp_h_pc&th=1,1,USB 2.0-only 16P Type-C Receptacle connector
-$8.99,$8.99,https://www.amazon.com/dp/B0CBKDN3R5?plpRedirect=mhFallback&ref=clp_hp_h_pc&th=1,1,TIP120 Kit
-$9.99,$9.99,https://www.amazon.com/Resistors-Tolerance-Through-Hole-Breadboard-Prototyping/dp/B0HLK3VS16/ref=sr_1_1_sspa?th=1,1,Resistor Kit
-$23.99,$23.99,https://www.amazon.com/dp/B0DSPDMDK1?plpRedirect=mhFallback&ref=clp_hp_h_pc,1,TMC2208 6pc
-$38.99,$38.99,https://www.amazon.com/dp/B0HC9VNR84?plpRedirect=mhFallback&ref=clp_hp_h_pc,1,MGN7 Linear Rails
-$9.99,$9.99,https://www.amazon.com/Fgruh-1260pcs-M2-Assortment-Stainless/dp/B0FG2CC91J/ref=sr_1_1_sspa?th=1,1,M2 Screw Kit
-$10.50,$42.00,https://www.amazon.com/STEPPERONLINE-Pancake-Stepper-Bipolar-Extruder/dp/B0B93PNYCP/ref=sr_1_1?th=1,4,NEMA17 Pancake Stepper
-$5.75,$5.75,https://www.amazon.com/Hapric-Screw-Assortment-8-35MM-Bolts/dp/B0DFWM68PX/ref=sr_1_4?th=1,1,M5 Screw Kit
-$9.99,$9.99,https://www.amazon.com/800Pcs-Assortment-Washers-Stainless-Printing/dp/B0DPHFXCKN/ref=sr_1_6_sspa,1,M3 Screw Kit
-$11.99,$11.99,https://www.amazon.com/3Dman-Toothless-Aluminum-Timing-Printer/dp/B07RV2T54M/ref=sr_1_15?th=1,1,Idler Pullies
-$16.99,$16.99,https://www.amazon.com/Zeelo-Timing-Tensioner-Torsion-Printer/dp/B08SMFM3Z6/ref=sr_1_4?th=1,1,Belt Set
-$24.60,$24.60,JLCPCB,1,Control PCB
-Total:,$260.12,,,
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+40pin 2.54mm Headers,Part,1,7.99,7.99,https://www.amazon.com/2-54mm-Breakaway-Female-Connector-Arduino/dp/B01MQ48T2V/ref=sr_1_2_sspa?th=1,,Grant,
+6mm Tactile Pushbutton,Part,1,5.89,5.89,https://www.amazon.com/QIYANGBRI-Momentary-Tactile-Button-Switch/dp/B0H1H8PGMD/ref=sr_1_2_sspa,,Grant,
+Cap 100µf Kit,Part,1,7.99,7.99,https://www.amazon.com/2-54mm-Breakaway-Female-Connector-Arduino/dp/B01MQ48T2V/ref=sr_1_2_sspa?th=1,,Grant,
+LED P5.0mm Kit,Part,1,4.59,4.59,https://www.amazon.com/California-JOS-50-PCS-Colorful/dp/B0CR886L92/ref=sr_1_3?th=1,,Grant,
+Screw Terminal Kit,Part,1,8.98,8.98,https://www.amazon.com/Tnisesm-0-2inch-Terminal-Connector-Spliced/dp/B088LSS14J/ref=sr_1_1_sspa?th=1,,Grant,
+Core2350B,Part,1,11.51,11.51,https://www.amazon.com/Waveshare-Core2350B-Raspberry-Dual-Architecture-Microcontroller/dp/B0FHHCF9J1/ref=sr_1_13,,Grant,
+USB 2.0-only 16P Type-C Receptacle connector,Part,1,9.90,9.90,https://www.amazon.com/dp/B0HK7RFDSF?plpRedirect=mhFallback&ref=clp_hp_h_pc&th=1,,Grant,
+TIP120 Kit,Part,1,8.99,8.99,https://www.amazon.com/dp/B0CBKDN3R5?plpRedirect=mhFallback&ref=clp_hp_h_pc&th=1,,Grant,
+Resistor Kit,Part,1,9.99,9.99,https://www.amazon.com/Resistors-Tolerance-Through-Hole-Breadboard-Prototyping/dp/B0HLK3VS16/ref=sr_1_1_sspa?th=1,,Grant,
+TMC2208 6pc,Part,1,23.99,23.99,https://www.amazon.com/dp/B0DSPDMDK1?plpRedirect=mhFallback&ref=clp_hp_h_pc,,Grant,
+MGN7 Linear Rails,Part,1,38.99,38.99,https://www.amazon.com/dp/B0HC9VNR84?plpRedirect=mhFallback&ref=clp_hp_h_pc,,Grant,
+M2 Screw Kit,Part,1,9.99,9.99,https://www.amazon.com/Fgruh-1260pcs-M2-Assortment-Stainless/dp/B0FG2CC91J/ref=sr_1_1_sspa?th=1,,Grant,
+NEMA17 Pancake Stepper,Part,4,10.50,42.00,https://www.amazon.com/STEPPERONLINE-Pancake-Stepper-Bipolar-Extruder/dp/B0B93PNYCP/ref=sr_1_1?th=1,,Grant,
+M5 Screw Kit,Part,1,5.75,5.75,https://www.amazon.com/Hapric-Screw-Assortment-8-35MM-Bolts/dp/B0DFWM68PX/ref=sr_1_4?th=1,,Grant,
+M3 Screw Kit,Part,1,9.99,9.99,https://www.amazon.com/800Pcs-Assortment-Washers-Stainless-Printing/dp/B0DPHFXCKN/ref=sr_1_6_sspa,,Grant,
+Idler Pullies,Part,1,11.99,11.99,https://www.amazon.com/3Dman-Toothless-Aluminum-Timing-Printer/dp/B07RV2T54M/ref=sr_1_15?th=1,,Grant,
+Belt Set,Part,1,16.99,16.99,https://www.amazon.com/Zeelo-Timing-Tensioner-Torsion-Printer/dp/B08SMFM3Z6/ref=sr_1_4?th=1,,Grant,
+Control PCB,PCB,1,24.60,24.60,,,Grant,JLCPCB
+Total,,,,260.12,,,,
